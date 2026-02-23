@@ -1,0 +1,44 @@
+body {
+    text-align: center;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 2.5rem;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+
+}
+
+.red {
+    background-color: #e74c3c;   /* bright red */
+}
+
+.yellow {
+    background-color: #f1c40f;   /* vibrant yellow */
+}
+
+.green {
+    background-color: #2ecc71;   /* fresh green */
+}
+
+.purple {
+    background-color: #9b59b6;   /* rich purple */
+}
+
+.flash {
+     background-color: white;
+    box-shadow: 0 0 20px white;
+}
+
+.userflash {
+        background-color: #00ffff;
+    box-shadow: 0 0 20px #00ffff;
+
+}
